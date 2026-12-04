@@ -105,6 +105,7 @@ const PERFIL = [
   "Nutra",
   "SaaS",
   "Aplicativos",
+  "DTC Brand",
 ];
 
 /* ---------------- montagem ---------------- */
@@ -159,7 +160,7 @@ function home() {
     '<p class="lead muted">Três níveis de parceria com o grupo, por contrato anual. Clique numa vaga aberta para ver tudo o que aquele nível recebe.</p></section>';
 
   h += '<section class="wrap"><div class="audience"><p class="big">' + esc(AJUSTES.receita) + '</p><p class="big-sub">' + esc(AJUSTES.receitaTexto) + '</p>' +
-    '<p class="aud-label">Donos das operações que escalam em quatro mercados</p>' +
+    '<p class="aud-label">Donos das operações que escalam em cinco mercados</p>' +
     '<ul class="chips">' + PERFIL.map((p) => "<li>" + p + "</li>").join("") + "</ul></div></section>";
 
   ORDEM.forEach((n, k) => {
