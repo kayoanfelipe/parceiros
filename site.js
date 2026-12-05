@@ -105,7 +105,7 @@ const PERFIL = [
   "Nutra",
   "SaaS",
   "Aplicativos",
-  "DTC Brand",
+  "DTC Brands",
 ];
 
 /* ---------------- montagem ---------------- */
