@@ -19,7 +19,7 @@ const AJUSTES = {
   whatsapp: "5543996459340",
   pagamento: "",
   preco: { principal: "R$ 150 mil por ano", oficiais: "R$ 50 mil por ano", apoiadores: "R$ 15 mil por ano" },
-  receitaEn: "R$ 6B+",
+  receitaEn: "US$ 1B+",
   receitaTextoEn: "in combined revenue from the group's members",
   pagamentoEn: "",
   precoEn: { principal: "R$ 150k per year", oficiais: "R$ 50k per year", apoiadores: "R$ 15k per year" },
