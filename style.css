@@ -6,11 +6,11 @@
   --ink-2: rgba(17,17,17,.65);
   --label: rgba(17,17,17,.65);
   --muted: rgba(17,17,17,.45);
-  --line: #e4ded5;
-  --soft: #efebe5;
+  --line: #d8d8db;
+  --soft: #e9e9eb;
   --dark: #111111;
-  --gold: #ba9969;
-  --beige: #d9d1c5;
+  --gold: #b8944e;
+  --beige: #d8d8db;
   --on-dark: #f5f5f5;
   --on-dark-2: rgba(245,245,245,.65);
 }
