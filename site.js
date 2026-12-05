@@ -22,7 +22,7 @@ const AJUSTES = {
   receitaEn: "US$ 1B+",
   receitaTextoEn: "in combined revenue from the group's members",
   pagamentoEn: "",
-  precoEn: { principal: "R$ 150k per year", oficiais: "R$ 50k per year", apoiadores: "R$ 15k per year" },
+  precoEn: { principal: "US$ 30k per year", oficiais: "US$ 10k per year", apoiadores: "US$ 3k per year" },
   vagas: {
     principal: [{ nome: "Slash", logo: "logos/slash.svg", reservado: true }],
     oficiais: [null, null, null, null],
