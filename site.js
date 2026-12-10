@@ -14,13 +14,13 @@
    são os mesmos textos em inglês. Vazio = usa o português.
 ------------------------------------------------------------------- */
 const AJUSTES = {
-  receita: "+R$ 6 bilhões",
-  receitaTexto: "em receita somada dos membros",
+  receita: "R$ 6 bi+",
+  receitaTexto: "em receita somada pelos membros do grupo",
   whatsapp: "5543996459340",
   pagamento: "",
   preco: { principal: "R$ 150 mil por ano", oficiais: "R$ 50 mil por ano", apoiadores: "R$ 15 mil por ano" },
   receitaEn: "US$ 1B+",
-  receitaTextoEn: "in combined member revenue",
+  receitaTextoEn: "in combined revenue from the group's members",
   pagamentoEn: "",
   precoEn: { principal: "US$ 30k per year", oficiais: "US$ 10k per year", apoiadores: "US$ 3k per year" },
   vagas: {
