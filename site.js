@@ -246,7 +246,7 @@ function home() {
     '<p class="lead muted">' + I('Três níveis de parceria com o grupo, por contrato anual. Clique numa vaga aberta para ver tudo o que aquele nível recebe.', 'Three levels of partnership with the group, under an annual contract. Click an open spot to see everything that level receives.') + '</p></section>';
 
   h += '<section class="wrap"><div class="audience"><p class="big">' + esc(I(AJUSTES.receita, AJUSTES.receitaEn || AJUSTES.receita)) + '</p><p class="big-sub">' + esc(I(AJUSTES.receitaTexto, AJUSTES.receitaTextoEn || AJUSTES.receitaTexto)) + '</p>' +
-    '<p class="aud-label">' + I('Donos das operações que escalam em cinco mercados', 'Owners of operations that scale across five markets') + '</p>' +
+    '<p class="aud-label">' + I('Donos das operações que escalam com resposta direta', 'Owners of the direct response businesses that scale') + '</p>' +
     '<ul class="chips">' + (ING() ? EN.PERFIL : PERFIL).map((p) => "<li>" + p + "</li>").join("") + "</ul></div></section>";
 
   ORDEM.forEach((n, k) => {
